@@ -6,4 +6,6 @@ Welcome to the web_pharmacy wiki!
 
 [Авторизация](wiki/Авторизация)
 
+[Добавление ЛС в корзину](https://github.com/YaTokha0903/web_pharmacy.wiki.git)
+
 [Загрузка рецепта](https://github.com/YaTokha0903/web_pharmacy.wiki.git)
