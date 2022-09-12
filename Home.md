@@ -6,4 +6,4 @@ Welcome to the web_pharmacy wiki!
 
 [Авторизация](wiki/Авторизация)
 
-[Загрузка рецепта](Wiki/Загрузка рецепта)
+[Загрузка рецепта](https://github.com/YaTokha0903/web_pharmacy.wiki.git)
