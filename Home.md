@@ -4,6 +4,8 @@ Welcome to the web_pharmacy wiki!
 
 Ссылки на основной функционал:
 
+[Регистрация](wiki/Регистрация)
+
 [Авторизация](wiki/Авторизация)
 
 [Добавление ЛС в корзину](https://github.com/YaTokha0903/web_pharmacy/wiki/%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9B%D0%A1-%D0%B2-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D1%83)
